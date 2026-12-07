@@ -7,4 +7,4 @@ Fixed case-insensitive city alias normalization.
  Sorted job results by `posted_on`, newest first.
  Added a Flask `GET /jobs` API endpoint.
  Removed no original job records or test cases.
- Deployment: Local testing completed; public deployment pending.
+ Deployment: Successfully deployed on Render; public API tested and working.
